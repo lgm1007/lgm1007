@@ -3,6 +3,9 @@
     <img src="images/usagi(1).gif" width="125" />
   </a>
   <a href="https://github.com/lgm1007" style="text-decoration: none;">
+    <img src="images/chiikawa-fruit-dance.gif" width="215" />
+  </a>
+  <a href="https://github.com/lgm1007" style="text-decoration: none;">
     <img src="images/shisa(1).gif" width="198" />
   </a>
 </div>
